@@ -57,8 +57,29 @@
       "created_at": "2026-11-29 22:26:49",
       "updatedAt": 1795962409661,
       "createdAt": 1795962409026
+    },
+    {
+      "id": "mx1y2t5u-kktuj9",
+      "record_date": "2026-11-29",
+      "customer_name": "精朗",
+      "revenue": "",
+      "industry_machine": "",
+      "competitors": "",
+      "personnel": "",
+      "opportunities": [
+        {
+          "id": "mx1y2503-r0ak3g",
+          "name": "楚能二期",
+          "stage": "商务谈判",
+          "competitors": "汇川等",
+          "volume": "170W"
+        }
+      ],
+      "created_at": "2026-11-29 22:38:51",
+      "updatedAt": 1795963131426,
+      "createdAt": 1795963130026
     }
   ],
   "deletedIds": [],
-  "updateTime": "2026/11/29 22:37:09"
+  "updateTime": "2026/11/29 22:38:54"
 }
