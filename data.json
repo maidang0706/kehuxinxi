@@ -7,10 +7,11 @@
       "revenue": "26年，3.8亿",
       "industry_machine": "镜头组装机",
       "competitors": "德康和德瑞",
-      "personnel": "王水仙\n王康",
+      "personnel": "王水仙\n王康：之前在眼千里，经常和深科达半导体pk，对钟浩的印象不好",
       "created_at": "2026-11-29 21:54:36",
-      "updatedAt": 1795960476929,
-      "createdAt": 1795960478459
+      "updatedAt": 1795965959551,
+      "createdAt": 1795960478459,
+      "opportunities": []
     },
     {
       "id": "mx1wjueo-n5amgc",
@@ -115,5 +116,5 @@
     }
   ],
   "deletedIds": [],
-  "updateTime": "2026/11/29 23:24:25"
+  "updateTime": "2026/11/29 23:26:03"
 }
