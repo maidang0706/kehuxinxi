@@ -87,30 +87,9 @@
       "industry_machine": "",
       "competitors": "",
       "personnel": "",
-      "opportunities": [
-        {
-          "id": "mx1y2503-r0ak3g",
-          "linkedFrom": "mx1y2t5u-kktuj9",
-          "linkedDate": "2026-11-29",
-          "linkedAt": "2026-11-29 23:07:16",
-          "name": "",
-          "stage": "",
-          "competitors": "新增泰莱和金旺达来报价了",
-          "volume": "",
-          "history": [
-            {
-              "name": "楚能二期",
-              "stage": "商务谈判",
-              "competitors": "汇川等",
-              "volume": "170W",
-              "editedAt": "2026-11-29 23:07:16",
-              "note": "关联时编辑前的原值"
-            }
-          ]
-        }
-      ],
+      "opportunities": [],
       "created_at": "2026-11-29 23:07:16",
-      "updatedAt": 1795964836176,
+      "updatedAt": 1795965252431,
       "createdAt": 1795964833885
     },
     {
@@ -149,5 +128,5 @@
     }
   ],
   "deletedIds": [],
-  "updateTime": "2026/11/29 23:14:11"
+  "updateTime": "2026/11/29 23:14:14"
 }
