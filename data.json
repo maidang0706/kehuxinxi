@@ -23,8 +23,29 @@
       "created_at": "2026-11-29 21:56:06",
       "updatedAt": 1795960566961,
       "createdAt": 1795960567841
+    },
+    {
+      "id": "mx1x4um6-qxxj8v",
+      "record_date": "2026-11-29",
+      "customer_name": "誉昊",
+      "revenue": "",
+      "industry_machine": "",
+      "competitors": "",
+      "personnel": "",
+      "opportunities": [
+        {
+          "id": "mx1x4bd9-g9k3nd",
+          "name": "李子言两款模组",
+          "stage": "",
+          "competitors": "",
+          "volume": ""
+        }
+      ],
+      "created_at": "2026-11-29 22:12:27",
+      "updatedAt": 1795961547006,
+      "createdAt": 1795961546710
     }
   ],
   "deletedIds": [],
-  "updateTime": "2026/11/29 22:11:04"
+  "updateTime": "2026/11/29 22:12:28"
 }
