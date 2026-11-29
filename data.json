@@ -23,8 +23,20 @@
       "created_at": "2026-11-29 21:56:06",
       "updatedAt": 1795960566961,
       "createdAt": 1795960567841
+    },
+    {
+      "id": "mx1wkmbz-sj3n2b",
+      "record_date": "2026-11-29",
+      "customer_name": "序列测试客户A",
+      "revenue": "1000万元",
+      "industry_machine": "",
+      "competitors": "",
+      "personnel": "",
+      "created_at": "2026-11-29 21:56:43",
+      "updatedAt": 1795960603151,
+      "createdAt": 1795960602353
     }
   ],
   "deletedIds": [],
-  "updateTime": "11/29/2026, 9:56:41 PM"
+  "updateTime": "11/29/2026, 9:56:44 PM"
 }
