@@ -1,54 +1,5 @@
 {
-  "customerRecords": [
-    {
-      "id": "mx1wq7vi-oq24mk",
-      "record_date": "2026-11-29",
-      "customer_name": "序列测试客户B",
-      "revenue": "2000万元",
-      "industry_machine": "",
-      "competitors": "",
-      "personnel": "",
-      "created_at": "2026-11-29 22:01:04",
-      "updatedAt": 1795960864350,
-      "createdAt": 1795960864830
-    },
-    {
-      "id": "mx1wq771-x5c7y9",
-      "record_date": "2026-11-29",
-      "customer_name": "序列测试客户A",
-      "revenue": "1000万元",
-      "industry_machine": "",
-      "competitors": "",
-      "personnel": "",
-      "created_at": "2026-11-29 22:01:03",
-      "updatedAt": 1795960863469,
-      "createdAt": 1795960863830
-    },
-    {
-      "id": "mx1wqnaa-91j669",
-      "record_date": "2026-11-29",
-      "customer_name": "序列测试客户B",
-      "revenue": "2000万元",
-      "industry_machine": "",
-      "competitors": "",
-      "personnel": "",
-      "created_at": "2026-11-29 22:01:24",
-      "updatedAt": 1795960884322,
-      "createdAt": 1795960882637
-    },
-    {
-      "id": "mx1wqmlt-mdnarz",
-      "record_date": "2026-11-29",
-      "customer_name": "序列测试客户A",
-      "revenue": "1000万元",
-      "industry_machine": "",
-      "competitors": "",
-      "personnel": "",
-      "created_at": "2026-11-29 22:01:23",
-      "updatedAt": 1795960883441,
-      "createdAt": 1795960881637
-    }
-  ],
+  "customerRecords": [],
   "deletedIds": [],
-  "updateTime": "11/29/2026, 10:01:24 PM"
+  "updateTime": "init"
 }
