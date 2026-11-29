@@ -1,5 +1,30 @@
 {
-  "customerRecords": [],
+  "customerRecords": [
+    {
+      "id": "mx1whwxt-eg19d9",
+      "record_date": "2026-11-29",
+      "customer_name": "捷牛",
+      "revenue": "26年，3.8亿",
+      "industry_machine": "镜头组装机",
+      "competitors": "德康和德瑞",
+      "personnel": "王水仙\n王康",
+      "created_at": "2026-11-29 21:54:36",
+      "updatedAt": 1795960476929,
+      "createdAt": 1795960478459
+    },
+    {
+      "id": "mx1wjueo-n5amgc",
+      "record_date": "2026-11-29",
+      "customer_name": "深圳中基",
+      "revenue": "",
+      "industry_machine": "",
+      "competitors": "",
+      "personnel": "新的供应链总监",
+      "created_at": "2026-11-29 21:56:06",
+      "updatedAt": 1795960566961,
+      "createdAt": 1795960567841
+    }
+  ],
   "deletedIds": [],
-  "updateTime": "2026/11/29 22:02:34"
+  "updateTime": "2026/11/29 22:03:37"
 }
