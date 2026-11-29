@@ -1,40 +1,6 @@
 {
-  "customerRecords": [
-    {
-      "id": "mx1w2572-9jmx94",
-      "record_date": "2026-11-29",
-      "customer_name": "同步测试客户",
-      "revenue": "999万元",
-      "industry_machine": "测试行业 / 测试机型",
-      "competitors": "",
-      "personnel": "",
-      "created_at": "2026-11-29 21:42:21",
-      "updatedAt": 1795959741134,
-      "createdAt": 1795959741983
-    }
-  ],
-  "todos": [
-    {
-      "text": "同步测试待办事项",
-      "date": "2026-11-29",
-      "time": "",
-      "isAllDay": true,
-      "isVisit": false,
-      "priority": "high",
-      "repeat": {
-        "type": 0,
-        "days": [],
-        "start": "",
-        "end": ""
-      },
-      "isWeekTodo": false,
-      "done": true,
-      "onlyDone": [],
-      "id": "mx1w241w-8vk7zw",
-      "updatedAt": 1795959740068,
-      "createdAt": 1795959741984
-    }
-  ],
+  "customerRecords": [],
+  "todos": [],
   "deletedIds": [],
-  "updateTime": "11/29/2026, 9:42:44 PM"
+  "updateTime": "init"
 }
