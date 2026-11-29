@@ -35,8 +35,32 @@
       "created_at": "2026-11-29 21:56:43",
       "updatedAt": 1795960603151,
       "createdAt": 1795960602353
+    },
+    {
+      "id": "mx1wlopg-pggy6i",
+      "record_date": "2026-11-29",
+      "customer_name": "序列测试客户B",
+      "revenue": "2000万元",
+      "industry_machine": "",
+      "competitors": "",
+      "personnel": "",
+      "created_at": "2026-11-29 21:57:32",
+      "updatedAt": 1795960652884,
+      "createdAt": 1795960650634
+    },
+    {
+      "id": "mx1wlo1t-xz9o04",
+      "record_date": "2026-11-29",
+      "customer_name": "序列测试客户A",
+      "revenue": "1000万元",
+      "industry_machine": "",
+      "competitors": "",
+      "personnel": "",
+      "created_at": "2026-11-29 21:57:32",
+      "updatedAt": 1795960652033,
+      "createdAt": 1795960649634
     }
   ],
   "deletedIds": [],
-  "updateTime": "11/29/2026, 9:57:30 PM"
+  "updateTime": "11/29/2026, 9:57:33 PM"
 }
