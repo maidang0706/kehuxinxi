@@ -1,18 +1,5 @@
 {
-  "customerRecords": [
-    {
-      "id": "mx1way9y-3c4lbf",
-      "record_date": "2026-11-29",
-      "customer_name": "纠错验证客户",
-      "revenue": "1000万元",
-      "industry_machine": "测试行业",
-      "competitors": "",
-      "personnel": "",
-      "created_at": "2026-11-29 21:49:12",
-      "updatedAt": 1795960152070,
-      "createdAt": 1795960153266
-    }
-  ],
+  "customerRecords": [],
   "deletedIds": [],
-  "updateTime": "11/29/2026, 9:50:23 PM"
+  "updateTime": "init"
 }
