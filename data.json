@@ -118,10 +118,10 @@
       "id": "mx30uohg-r03vji",
       "record_date": "2026-11-30",
       "customer_name": "迪尔泰",
-      "revenue": "",
-      "industry_machine": "",
-      "competitors": "",
-      "personnel": "",
+      "revenue": "主要客户是锂电池行业的二线品牌，之前也做比亚迪的治具，26年上半年有个中基做俄罗斯项目的包蓝膜机",
+      "industry_machine": "锂电池，包蓝膜机",
+      "competitors": "之前清陶用过智赢的直线电机",
+      "personnel": "机构老大，舒悦\n机构，余雄权，刘洋\n项目工程师，陈工\n采购工程师，黄工",
       "opportunities": [
         {
           "id": "mx30t6du-6cx8h2",
@@ -139,10 +139,10 @@
         }
       ],
       "created_at": "2026-11-30 16:44:17",
-      "updatedAt": 1796028257140,
+      "updatedAt": 1796028549184,
       "createdAt": 1796028252250
     }
   ],
   "deletedIds": [],
-  "updateTime": "2026/11/30 16:46:33"
+  "updateTime": "2026/11/30 16:49:11"
 }
