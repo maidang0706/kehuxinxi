@@ -227,11 +227,43 @@
       "source_created_at": "2026-11-30 22:42:26",
       "updatedAt": 1796050305183,
       "createdAt": 1796049773941
+    },
+    {
+      "id": "mx464rmc-3852pc",
+      "record_date": "2026-12-01",
+      "customer_name": "联申达",
+      "revenue": "",
+      "industry_machine": "",
+      "competitors": "",
+      "personnel": "",
+      "visitor": "机构陈工",
+      "visit_content": "找陈工对接新的需求，梁总不在公司，客户生意很好，车间都摆满了设备。",
+      "opportunities": [
+        {
+          "id": "mx45srp9-wz5f5j",
+          "name": "陈工双动子模组替换双丝杆",
+          "volume": "",
+          "stage": "前期方案评估",
+          "competitors": "",
+          "project": "客户的新需求"
+        },
+        {
+          "id": "mx45y8z3-arih3s",
+          "name": "替换上银十字平台",
+          "volume": "",
+          "stage": "前期跟进",
+          "competitors": "这一批给上银下了12台机器订单",
+          "project": ""
+        }
+      ],
+      "created_at": "2026-12-01 11:59:52",
+      "updatedAt": 1796097592020,
+      "createdAt": 1796097583139
     }
   ],
   "segmentSummaries": [],
   "deletedIds": [
     "mx3cs04l-oq9zp5"
   ],
-  "updateTime": "2026/12/1 11:50:07"
+  "updateTime": "2026/12/1 11:59:54"
 }
