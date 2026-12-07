@@ -312,11 +312,26 @@
       "created_at": "2026-12-02 10:49:29",
       "updatedAt": 1796179769880,
       "createdAt": 1796179759680
+    },
+    {
+      "id": "mxd396z9-mn2y08",
+      "record_date": "2026-12-07",
+      "customer_name": "精朗",
+      "revenue": "",
+      "industry_machine": "",
+      "competitors": "",
+      "personnel": "",
+      "visitor": "",
+      "visit_content": "拜访技术南工，了解楚能项目情况，还没有定品牌，目前他们要求所有供应商提供模组宽度，导轨品牌和规格，滑块数量等参数，保证大家都是相同参数进行比价。\n\n拜访采购范经理，指出想换上银导轨，说他们之前正力项目使用tbi导轨有问题，表明我们用了很多tbi导轨，目前没有问题，她说今天晚上还有一家供应商会给最终价格，明天或者后天就会定下来品牌，问我们还能不能调价，说明已经调不了拉。",
+      "opportunities": [],
+      "created_at": "2026-12-07 17:49:15",
+      "updatedAt": 1796636955285,
+      "createdAt": 1796636943343
     }
   ],
   "segmentSummaries": [],
   "deletedIds": [
     "mx3cs04l-oq9zp5"
   ],
-  "updateTime": "2026/12/7 17:43:45"
+  "updateTime": "2026/12/7 17:49:17"
 }
