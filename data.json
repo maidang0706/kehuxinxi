@@ -327,11 +327,43 @@
       "created_at": "2026-12-07 17:49:15",
       "updatedAt": 1796636955285,
       "createdAt": 1796636943343
+    },
+    {
+      "id": "mxe5hjpa-9y8flr",
+      "record_date": "2026-12-08",
+      "customer_name": "中基",
+      "revenue": "",
+      "industry_machine": "",
+      "competitors": "",
+      "personnel": "李辉是超声波组的负责人，车工现在不负责具体设计",
+      "visitor": "铝壳组邹工",
+      "visit_content": "",
+      "opportunities": [
+        {
+          "id": "mxe5e43c-aqy4dj",
+          "name": "希倍铝壳10ppm",
+          "volume": "",
+          "stage": "刚接单，还没有立项",
+          "competitors": "",
+          "project": "和邹工对接氦检机选型"
+        },
+        {
+          "id": "mxe5fjho-unyvji",
+          "name": "极电的满焊机",
+          "volume": "",
+          "stage": "",
+          "competitors": "",
+          "project": "指定横川，我们不在名录。"
+        }
+      ],
+      "created_at": "2026-12-08 11:39:30",
+      "updatedAt": 1796701170430,
+      "createdAt": 1796701157331
     }
   ],
   "segmentSummaries": [],
   "deletedIds": [
     "mx3cs04l-oq9zp5"
   ],
-  "updateTime": "2026/12/8 11:36:00"
+  "updateTime": "2026/12/8 11:39:32"
 }
