@@ -359,11 +359,35 @@
       "created_at": "2026-12-08 11:39:30",
       "updatedAt": 1796701170430,
       "createdAt": 1796701157331
+    },
+    {
+      "id": "mxftwfsx-m28rzv",
+      "record_date": "2026-12-09",
+      "customer_name": "捷牛",
+      "revenue": "",
+      "industry_machine": "",
+      "competitors": "",
+      "personnel": "",
+      "visitor": "闫纪冰",
+      "visit_content": "",
+      "opportunities": [
+        {
+          "id": "mxftufso-91trwz",
+          "name": "微型镜片六面检测机",
+          "volume": "新研发的机型，用一个ddr",
+          "stage": "方案设计阶段",
+          "competitors": "",
+          "project": ""
+        }
+      ],
+      "created_at": "2026-12-09 15:50:42",
+      "updatedAt": 1796802642177,
+      "createdAt": 1796802628195
     }
   ],
   "segmentSummaries": [],
   "deletedIds": [
     "mx3cs04l-oq9zp5"
   ],
-  "updateTime": "2026/12/9 15:48:04"
+  "updateTime": "2026/12/9 15:50:44"
 }
