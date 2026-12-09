@@ -383,49 +383,12 @@
       "created_at": "2026-12-09 15:50:42",
       "updatedAt": 1796802642177,
       "createdAt": 1796802628195
-    },
-    {
-      "id": "mxg6mmtx-745jsb",
-      "record_date": "2026-12-09",
-      "customer_name": "精朗",
-      "revenue": "",
-      "industry_machine": "",
-      "competitors": "",
-      "personnel": "",
-      "visitor": "",
-      "visit_content": "",
-      "opportunities": [
-        {
-          "id": "mx1y2503-r0ak3g",
-          "linkedFrom": "mx1y2t5u-kktuj9",
-          "linkedDate": "2026-11-29",
-          "linkedAt": "2026-12-09 21:46:59",
-          "name": "楚能二期",
-          "volume": "120W",
-          "stage": "商务谈判",
-          "competitors": "汇川等",
-          "project": "",
-          "history": [
-            {
-              "name": "楚能二期",
-              "volume": "170W",
-              "stage": "商务谈判",
-              "competitors": "汇川等",
-              "project": "",
-              "editedAt": "2026-12-09 21:46:59",
-              "note": "关联时编辑前的原值"
-            }
-          ]
-        }
-      ],
-      "created_at": "2026-12-09 21:46:59",
-      "updatedAt": 1796824019733,
-      "createdAt": 1796824004639
     }
   ],
   "segmentSummaries": [],
   "deletedIds": [
-    "mx3cs04l-oq9zp5"
+    "mx3cs04l-oq9zp5",
+    "mxg6mmtx-745jsb"
   ],
-  "updateTime": "2026/12/9 21:47:01"
+  "updateTime": "2026/12/9 21:47:35"
 }
