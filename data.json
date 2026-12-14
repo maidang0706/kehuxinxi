@@ -383,6 +383,38 @@
       "created_at": "2026-12-09 15:50:42",
       "updatedAt": 1796802642177,
       "createdAt": 1796802628195
+    },
+    {
+      "id": "mxnj9h6q-s44wo2",
+      "record_date": "2026-12-15",
+      "customer_name": "精朗",
+      "revenue": "",
+      "industry_machine": "",
+      "competitors": "",
+      "personnel": "",
+      "visitor": "",
+      "visit_content": "",
+      "opportunities": [
+        {
+          "id": "mxnj8s6i-3s3a62",
+          "name": "范经理说的国轩项目",
+          "volume": "",
+          "stage": "",
+          "competitors": "",
+          "project": ""
+        },
+        {
+          "id": "mxnj95pv-v34bdb",
+          "name": "范经理说的瑞浦柳州项目",
+          "volume": "",
+          "stage": "",
+          "competitors": "",
+          "project": ""
+        }
+      ],
+      "created_at": "2026-12-15 01:15:04",
+      "updatedAt": 1797268504131,
+      "createdAt": 1797268489701
     }
   ],
   "segmentSummaries": [],
@@ -390,5 +422,5 @@
     "mx3cs04l-oq9zp5",
     "mxg6mmtx-745jsb"
   ],
-  "updateTime": "2026/12/15 00:42:44"
+  "updateTime": "2026/12/15 01:15:06"
 }
