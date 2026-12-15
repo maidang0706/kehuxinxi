@@ -433,11 +433,20 @@
           "volume": "",
           "stage": "",
           "competitors": "",
+          "project": "",
+          "history": []
+        },
+        {
+          "id": "mxontfe0-ypqgqg",
+          "name": "杨俊的鹏辉项目",
+          "volume": "",
+          "stage": "",
+          "competitors": "",
           "project": ""
         }
       ],
       "created_at": "2026-12-15 17:27:08",
-      "updatedAt": 1797326828886,
+      "updatedAt": 1797336630141,
       "createdAt": 1797326812823
     }
   ],
@@ -446,5 +455,5 @@
     "mx3cs04l-oq9zp5",
     "mxg6mmtx-745jsb"
   ],
-  "updateTime": "2026/12/15 20:10:05"
+  "updateTime": "2026/12/15 20:10:31"
 }
