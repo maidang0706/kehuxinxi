@@ -487,6 +487,30 @@
       "created_at": "2026-12-16 21:51:58",
       "updatedAt": 1797429118250,
       "createdAt": 1797429102391
+    },
+    {
+      "id": "mxq6xy1s-qpcht4",
+      "record_date": "2026-11-11",
+      "customer_name": "博明视觉",
+      "revenue": "",
+      "industry_machine": "",
+      "competitors": "标准机型老板不肯换，还是用的雅克贝思",
+      "personnel": "",
+      "visitor": "",
+      "visit_content": "",
+      "opportunities": [
+        {
+          "id": "mxq6xmyk-ty3uyb",
+          "name": "新的PCB检测机",
+          "volume": "",
+          "stage": "",
+          "competitors": "",
+          "project": "新机型还在设计中，用动定子+大理石方案， 也是PCB检测机"
+        }
+      ],
+      "created_at": "2026-12-16 21:53:29",
+      "updatedAt": 1797429209248,
+      "createdAt": 1797429192535
     }
   ],
   "segmentSummaries": [],
@@ -494,5 +518,5 @@
     "mx3cs04l-oq9zp5",
     "mxg6mmtx-745jsb"
   ],
-  "updateTime": "2026/12/16 21:52:02"
+  "updateTime": "2026/12/16 21:53:33"
 }
