@@ -448,6 +448,30 @@
       "created_at": "2026-12-15 17:27:08",
       "updatedAt": 1797336630141,
       "createdAt": 1797326812823
+    },
+    {
+      "id": "mxpjsjrl-0yjk6n",
+      "record_date": "2026-12-16",
+      "customer_name": "科瑞思",
+      "revenue": "",
+      "industry_machine": "",
+      "competitors": "AKD",
+      "personnel": "老板黄总",
+      "visitor": "机构经理廖远旭",
+      "visit_content": "了解项目情况，他们的终端客户是顺络电子，目前还有2条线要下单，不确定是这个月月底还是下个月，这两条线是给东莞顺络的，顺络那边在斗门也盖了厂房，明年还有12条线。",
+      "opportunities": [
+        {
+          "id": "mxpjphfy-efmcjd",
+          "name": "幕布设备",
+          "volume": "",
+          "stage": "",
+          "competitors": "用akd的丝杆和皮带模组",
+          "project": "说是这种玻璃加太阳能板的组装加点胶设备，现在是国家支持和主力在推的产品，黄总是给他的朋友做的"
+        }
+      ],
+      "created_at": "2026-12-16 11:05:26",
+      "updatedAt": 1797390326289,
+      "createdAt": 1797390309495
     }
   ],
   "segmentSummaries": [],
@@ -455,5 +479,5 @@
     "mx3cs04l-oq9zp5",
     "mxg6mmtx-745jsb"
   ],
-  "updateTime": "2026/12/16 10:59:53"
+  "updateTime": "2026/12/16 11:05:28"
 }
