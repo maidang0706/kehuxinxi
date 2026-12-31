@@ -683,6 +683,30 @@
       "created_at": "2026-12-31 15:50:36",
       "updatedAt": 1798703436098,
       "createdAt": 1798703413360
+    },
+    {
+      "id": "mybobqm9-byydlg",
+      "record_date": "2026-12-31",
+      "customer_name": "科瑞",
+      "revenue": "26年切叠一体机大概做了50台",
+      "industry_machine": "切叠主要做CATL和海辰，目前还有融捷，阳光的项目，融捷暂停了，阳光的最近要投标。\n包蓝膜机主要做中航的。确认下半年中航的项目没有启动",
+      "competitors": "切叠主要用智赢和横川",
+      "personnel": "包蓝膜的和李鸿飞一样的职位的是赖海生。段小炎是技术的负责人。\n切叠部门和装配线部门合并了，李鸿飞是业务线的老大，切叠技术老大是付正，装配线老大是蒙家才，付正比蒙家才级别要高。",
+      "visitor": "",
+      "visit_content": "",
+      "opportunities": [
+        {
+          "id": "mybo8ele-5extos",
+          "name": "阳光32台切叠一体机",
+          "volume": "",
+          "stage": "最近要投标",
+          "competitors": "我们不在名录里面",
+          "project": ""
+        }
+      ],
+      "created_at": "2026-12-31 22:43:15",
+      "updatedAt": 1798728195969,
+      "createdAt": 1798728171025
     }
   ],
   "segmentSummaries": [],
@@ -690,5 +714,5 @@
     "mx3cs04l-oq9zp5",
     "mxg6mmtx-745jsb"
   ],
-  "updateTime": "2026/12/31 15:50:41"
+  "updateTime": "2026/12/31 22:43:20"
 }
