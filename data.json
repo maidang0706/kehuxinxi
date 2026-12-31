@@ -659,6 +659,30 @@
       "created_at": "2026-12-27 20:56:36",
       "updatedAt": 1798376196068,
       "createdAt": 1798376171867
+    },
+    {
+      "id": "myb9l1s2-88fs5b",
+      "record_date": "2026-12-31",
+      "customer_name": "深圳中基",
+      "revenue": "",
+      "industry_machine": "",
+      "competitors": "",
+      "personnel": "",
+      "visitor": "",
+      "visit_content": "",
+      "opportunities": [
+        {
+          "id": "myb9hc0w-okewoj",
+          "name": "今朝26年12月项目氦检机",
+          "volume": "",
+          "stage": "",
+          "competitors": "",
+          "project": ""
+        }
+      ],
+      "created_at": "2026-12-31 15:50:36",
+      "updatedAt": 1798703436098,
+      "createdAt": 1798703413360
     }
   ],
   "segmentSummaries": [],
@@ -666,5 +690,5 @@
     "mx3cs04l-oq9zp5",
     "mxg6mmtx-745jsb"
   ],
-  "updateTime": "2026/12/31 15:47:34"
+  "updateTime": "2026/12/31 15:50:41"
 }
